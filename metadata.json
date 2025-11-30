@@ -1,0 +1,7 @@
+{
+  "name": "CashFlow Mate",
+  "description": "A smart cashier helper for supermarkets with AI-powered OCR, bookkeeping, and shift reconciliation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
